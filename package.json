@@ -1,0 +1,14 @@
+{
+  "name": "env-audit",
+  "version": "1.0.0",
+  "description": "Check environment files against an example without exposing their values.",
+  "type": "module",
+  "bin": { "env-audit": "bin/env-audit.js" },
+  "exports": "./src/audit.js",
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/hdhw/env-audit.git" },
+  "keywords": ["dotenv", "environment", "cli", "validation", "configuration"]
+}
